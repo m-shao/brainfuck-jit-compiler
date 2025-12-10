@@ -1,0 +1,21 @@
+# Compiled binaries
+brainfuck_jit
+brainfuck_jit_test
+*.exe
+*.o
+*.obj
+
+# Build artifacts
+*.out
+a.out
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
